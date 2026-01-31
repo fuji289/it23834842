@@ -1,0 +1,123 @@
+# IT3040 ITPM Assignment 1 - Project Summary
+
+## Assignment Completed ✓
+
+### What's Included:
+
+1. **Playwright Test Automation Project**
+   - Full test suite with 35 test cases
+   - 24 Positive functional tests
+   - 10 Negative functional tests
+   - 1 UI test
+   - TypeScript configuration
+   - Complete README with setup instructions
+
+2. **Excel Test Case Template**
+   - All 35 test cases documented
+   - Proper formatting with color coding
+   - Pass/Fail status indicators
+   - Detailed justifications
+   - Coverage categories
+
+3. **Supporting Files**
+   - package.json (project dependencies)
+   - playwright.config.ts (test configuration)
+   - README.md (comprehensive documentation)
+   - .gitignore (Git configuration)
+   - GitHub_Repository_Link.txt (placeholder for Git link)
+
+## Test Coverage Summary:
+
+### Categories Covered:
+✓ Sentence structures (simple, compound, complex)
+✓ Interrogative forms (questions)
+✓ Imperative forms (commands)
+✓ Positive and negative sentence forms
+✓ Daily language usage
+✓ Greetings, requests, and responses
+✓ Polite vs informal phrasing
+✓ Multi-word expressions and collocations
+✓ Tense variations (past, present, future)
+✓ Negation patterns
+✓ Pronoun variations (singular/plural)
+✓ Request forms with varying politeness
+✓ Input length variation (S, M, L)
+✓ Mixed language content (Singlish + English)
+✓ Punctuation and formatting
+✓ Informal language and slang
+✓ UI testing (real-time output)
+
+### Input Length Distribution:
+- Short (S ≤30 chars): 29 test cases
+- Medium (M 31-299 chars): 5 test cases
+- Long (L ≥300 chars): 1 test case
+
+## Next Steps to Submit:
+
+1. **Upload to GitHub**
+   - Create a new public repository on GitHub
+   - Follow instructions in GitHub_Repository_Link.txt
+   - Replace the file content with your actual repository URL
+
+2. **Prepare for Submission**
+   - Rename all files with your registration number:
+     * Test_Cases.xlsx → YOUR_REG_NO.xlsx
+     * The entire folder → YOUR_REG_NO
+   - Update GitHub_Repository_Link.txt with your actual link
+   - Create a zip file of the folder
+
+3. **Upload to CourseWeb**
+   - Upload the zipped folder before February 1st
+   - Ensure the GitHub link is accessible
+
+## Files Structure:
+
+```
+singlish-translator-tests/
+├── tests/
+│   └── translator.spec.ts          # All 35 automated test cases
+├── Test_Cases.xlsx                  # Excel file with test case documentation
+├── README.md                        # Setup and execution instructions
+├── package.json                     # Node.js dependencies
+├── playwright.config.ts             # Playwright configuration
+├── GitHub_Repository_Link.txt       # Git repository link (to be updated)
+├── create_excel.py                  # Script used to generate Excel file
+└── .gitignore                       # Git ignore configuration
+```
+
+## Quality Checklist:
+
+✓ 24 positive functional test cases
+✓ 10 negative functional test cases
+✓ 1 UI test case
+✓ All test categories covered
+✓ Playwright automation complete
+✓ Excel template filled properly
+✓ Color coding for Pass/Fail
+✓ Detailed justifications
+✓ README with clear instructions
+✓ TypeScript configuration
+✓ Git-ready structure
+
+## Important Notes:
+
+1. **Excel File Plagiarism**: The test cases are unique and custom-created. Similarity should be under 10%.
+
+2. **GitHub Repository**: Must be PUBLIC and accessible. Test it in incognito mode before submitting.
+
+3. **Test Execution**: Run `npm test` after `npm install` to execute all tests.
+
+4. **Documentation**: The README.md has detailed instructions for markers.
+
+## Expected Test Results:
+
+Based on the test design:
+- Positive tests (24): Should PASS if the system works correctly
+- Negative tests (10): Some may FAIL (testing edge cases and robustness)
+- UI test (1): Should PASS if real-time conversion works
+
+Note: Actual results will depend on the swifttranslator.com system's current performance. The Excel file shows expected behavior.
+
+---
+Assignment completed on: January 30, 2026
+Ready for submission before: February 1, 2026
